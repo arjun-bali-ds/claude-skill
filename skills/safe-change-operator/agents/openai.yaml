@@ -1,0 +1,5 @@
+version: 1
+metadata:
+  display_name: Safe Change Operator
+  short_description: Reduces risky edits with verification gates.
+  default_prompt: Perform a preflight risk scan, define scope and verification contracts, then execute a bounded safe change.

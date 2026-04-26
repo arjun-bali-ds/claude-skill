@@ -1,0 +1,5 @@
+version: 1
+metadata:
+  display_name: Repo Cartographer
+  short_description: Maps unfamiliar repos before edits.
+  default_prompt: Map this repository and propose minimal-risk implementation paths before any code changes.
