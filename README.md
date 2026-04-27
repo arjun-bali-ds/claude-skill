@@ -2,6 +2,28 @@
 
 This repo contains two production-oriented skills designed to address common agentic coding failure modes without duplicating the typical "just be careful" guidance.
 
+## Quick start (easy mode)
+
+If your environment does not support plugin/marketplace install flows, use [`fallback.md`](fallback.md):
+
+1. Copy `fallback.md` into your project as `CLAUDE.md`.
+2. Start Claude Code in that project folder.
+3. Chat normally; the guardrails in `CLAUDE.md` will shape behavior.
+
+This is the same idea as a "drop-in policy file" fallback: no special installer required.
+
+## Slash-command style usage (`/something`)
+
+Yes — this is now supported via Claude Code custom commands.
+
+1. Copy this repo's `.claude/commands/` folder into your target project.
+2. Start Claude Code in that project.
+3. Use:
+   - `/repo-map <task>`
+   - `/safe-change <task>`
+
+These commands invoke the same workflows as the two skills, but with a simpler UX.
+
 ## Skills
 
 ### 1) `repo-cartographer`
